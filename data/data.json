@@ -1,0 +1,56 @@
+{
+  "rooms": [
+    {"name":"Deluxe King","price":"120€ / nuit","img":"https://images.unsplash.com/photo-1609947015221-b4b1b2c3b005?q=80&w=800&auto=format&fit=crop","bedType":"King","capacity":2,"size":28},
+    {"name":"Suite Lune","price":"220€ / nuit","img":"https://images.unsplash.com/photo-1559599101-41e23d54a4f7?q=80&w=800&auto=format&fit=crop","bedType":"King","capacity":3,"size":40},
+    {"name":"Twin Confort","price":"95€ / nuit","img":"https://images.unsplash.com/photo-1496412705862-4bde3f29407d?q=80&w=800&auto=format&fit=crop","bedType":"Twin","capacity":2,"size":22},
+    {"name":"Premium Vue Mer","price":"180€ / nuit","img":"https://images.unsplash.com/photo-1505692794403-34c3b4c8f7d7?q=80&w=800&auto=format&fit=crop","bedType":"Queen","capacity":2,"size":26},
+    {"name":"Junior Suite","price":"150€ / nuit","img":"https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=800&auto=format&fit=crop","bedType":"Queen","capacity":3,"size":32},
+    {"name":"Suite Executive","price":"260€ / nuit","img":"https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=800&auto=format&fit=crop","bedType":"King","capacity":4,"size":50},
+    {"name":"Chambre Simple","price":"75€ / nuit","img":"https://images.unsplash.com/photo-1551538827-9d12282d7b32?q=80&w=800&auto=format&fit=crop","bedType":"Single","capacity":1,"size":18},
+    {"name":"Chambre Familiale","price":"135€ / nuit","img":"https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800&auto=format&fit=crop","bedType":"Queen","capacity":4,"size":36},
+    {"name":"Loft Urbain","price":"200€ / nuit","img":"https://images.unsplash.com/photo-1519710884000-4e2a1a4e1b06?q=80&w=800&auto=format&fit=crop","bedType":"King","capacity":2,"size":42},
+    {"name":"Suite Présidentielle","price":"420€ / nuit","img":"https://images.unsplash.com/photo-1582582494700-c1211b0f09fa?q=80&w=800&auto=format&fit=crop","bedType":"King","capacity":4,"size":80},
+    {"name":"Chambre Jardin","price":"110€ / nuit","img":"https://images.unsplash.com/photo-1522708323590-9433b4caa5c0?q=80&w=800&auto=format&fit=crop","bedType":"Queen","capacity":2,"size":24},
+    {"name":"Studio Confort","price":"90€ / nuit","img":"https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=800&auto=format&fit=crop","bedType":"Double","capacity":2,"size":20}
+  ],
+  "conferences": [
+    {"name":"Salle Orion","price":"450€ / jour","img":"https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?q=80&w=800&auto=format&fit=crop","capacity":120,"equipment":"Projecteur, Sono"},
+    {"name":"Salle Cosmos","price":"620€ / jour","img":"https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=800&auto=format&fit=crop","capacity":200,"equipment":"Écrans, Microphones"},
+    {"name":"Salle Nova","price":"380€ / jour","img":"https://images.unsplash.com/photo-1540574163026-643ea20ade25?q=80&w=800&auto=format&fit=crop","capacity":80,"equipment":"Paperboard, Wi-Fi"},
+    {"name":"Salle Éclipse","price":"540€ / jour","img":"https://images.unsplash.com/photo-1560448205-fc1f4f45f00f?q=80&w=800&auto=format&fit=crop","capacity":150,"equipment":"Projecteur 4K"},
+    {"name":"Salle Horizon","price":"480€ / jour","img":"https://images.unsplash.com/photo-1538688274500-9a2cb66a9c67?q=80&w=800&auto=format&fit=crop","capacity":120,"equipment":"Sono, Écrans"},
+    {"name":"Salle Zénith","price":"700€ / jour","img":"https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=800&auto=format&fit=crop","capacity":250,"equipment":"Salle premium"},
+    {"name":"Salle Boréale","price":"520€ / jour","img":"https://images.unsplash.com/photo-1565728744382-61accd4aa8f1?q=80&w=800&auto=format&fit=crop","capacity":140,"equipment":"Sonorisation"},
+    {"name":"Salle Atlas","price":"650€ / jour","img":"https://images.unsplash.com/photo-1556767576-5ec41e5f5d79?q=80&w=800&auto=format&fit=crop","capacity":220,"equipment":"Multiples écrans"},
+    {"name":"Salle Vega","price":"590€ / jour","img":"https://images.unsplash.com/photo-1573167243877-79f0f0d0c34b?q=80&w=800&auto=format&fit=crop","capacity":180,"equipment":"Wi-Fi dédié"}
+  ],
+  "catering": [
+    {"name":"Kanda ti Nyama","price":"17€ / pers","img":"https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"},
+    {"name":"Saka-Saka","price":"16€ / pers","img":"https://images.unsplash.com/photo-1495197359483-d092478c170a?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"},
+    {"name":"Fufu & Sauce","price":"15€ / pers","img":"https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"},
+    {"name":"Gombo","price":"16€ / pers","img":"https://images.unsplash.com/photo-1543351611-58f9cfdc7f09?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"},
+    {"name":"Poisson braisé","price":"18€ / pers","img":"https://images.unsplash.com/photo-1551183053-8f9c9d56b8b9?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"},
+    {"name":"Plantains grillés","price":"14€ / pers","img":"https://images.unsplash.com/photo-1604908554049-433d1616adf9?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"},
+    {"name":"Riz sauce arachide","price":"16€ / pers","img":"https://images.unsplash.com/photo-1514996937319-344454492b37?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"},
+    {"name":"Boulettes de manioc","price":"15€ / pers","img":"https://images.unsplash.com/photo-1526318472351-c75aa38a4a4b?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"},
+    {"name":"Sauce gnetum","price":"17€ / pers","img":"https://images.unsplash.com/photo-1526318472351-484a7d6a4a4b?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"},
+    {"name":"Makara","price":"12€ / pers","img":"https://images.unsplash.com/photo-1535920527000-3d1c3f6b1f64?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"},
+    {"name":"Koko & Poisson","price":"18€ / pers","img":"https://images.unsplash.com/photo-1490633874781-1c1a1e1f0c49?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"},
+    {"name":"Feuilles de manioc","price":"15€ / pers","img":"https://images.unsplash.com/photo-1550353127-b0da3aeaa0ca?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"},
+    {"name":"Poulet fumé","price":"19€ / pers","img":"https://images.unsplash.com/photo-1467003909585-2f8a72700288?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"},
+    {"name":"Haricots épicés","price":"14€ / pers","img":"https://images.unsplash.com/photo-1544025162-76d694265947?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"},
+    {"name":"Igname pilée","price":"16€ / pers","img":"https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"},
+    {"name":"Poisson sauce tomate","price":"17€ / pers","img":"https://images.unsplash.com/photo-1551218808-94e220e084d2?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"},
+    {"name":"Sauté de bœuf","price":"20€ / pers","img":"https://images.unsplash.com/photo-1550332781-5f1b6a8f9fd1?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"},
+    {"name":"Banane plantain pilée","price":"15€ / pers","img":"https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"},
+    {"name":"Taro sauce jaune","price":"18€ / pers","img":"https://images.unsplash.com/photo-1511689660979-9514a55d3a2b?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"},
+    {"name":"Brochettes de bœuf","price":"19€ / pers","img":"https://images.unsplash.com/photo-1553163147-622ab57be1c3?q=80&w=800&auto=format&fit=crop","category":"Centrafricain","origin":"RCA"}
+  ],
+  "clients": [
+    {"name":"Jean Dupont","img":"https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=400&auto=format&fit=crop","email":"jean.dupont@example.com","phone":"+33 6 12 34 56 78"},
+    {"name":"Marie Martin","img":"https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400&auto=format&fit=crop","email":"marie.martin@example.com","phone":"+33 6 98 76 54 32"},
+    {"name":"Pierre Durand","img":"https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=400&auto=format&fit=crop","email":"pierre.durand@example.com","phone":"+33 7 88 66 55 44"},
+    {"name":"Sophie Bernard","img":"https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=400&auto=format&fit=crop","email":"sophie.bernard@example.com","phone":"+33 6 44 55 66 77"}
+  ],
+  "reservations": []
+}
